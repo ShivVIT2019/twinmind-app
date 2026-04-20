@@ -259,4 +259,4 @@ On a good connection, measured end to end:
 
 ## License
 
-MIT for the submission author. Prompts and architecture are yours to evaluate however you like.
+Sivasai Atchyut Akella 
