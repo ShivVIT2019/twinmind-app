@@ -8,8 +8,8 @@ Built against the spec in the TwinMind Full-Stack / Prompt Engineer assignment.
 
 ## Live demo
 
-- **Deployed:** _add Vercel URL here_
-- **Repo:** _add GitHub URL here_
+- **Deployed:** https://twinmind-app.vercel.app
+- **Repo:** https://github.com/ShivVIT2019/twinmind-app
 
 Paste your Groq API key in the Settings modal when prompted. Nothing is stored server-side.
 
