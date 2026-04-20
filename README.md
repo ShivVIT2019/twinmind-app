@@ -29,6 +29,20 @@ No `.env` file is required to run the app — all calls go through the user-supp
 
 ---
 
+## What I built after using TwinMind's product
+
+Before writing code I signed up for TwinMind, recorded a 2-minute session, and looked at what the real product produces. Their post-meeting output is strong: a structured summary with thematic H2 section headings ("Writing Goals Down as a Physical Commitment", "Visual Cues as Daily Reinforcement"), an Action Items checklist tagged by speaker ("Speaker A / listener: …"), and direct-quote preservation pulled verbatim from the transcript.
+
+I deliberately focused this build on the **live** suggestions flow — the mid-conversation layer the spec and prototype highlight — and stopped short of post-recording synthesis. A few things from TwinMind's product I left out on purpose:
+
+- **Thematic section headings.** Useful for a 30+ minute post-meeting summary, overkill for a live-suggestions column. My middle column stays chronological by batch, which matches how a user glances at it during a conversation.
+- **Speaker diarization and speaker-tagged action items.** Achievable with Whisper v3's `verbose_json` response format, but adds a layer of parsing and UI that doesn't earn its place in the 30s live loop.
+- **Direct-quote preservation.** TwinMind's summary pulls exact transcript phrases in quotes. My card previews paraphrase for brevity. For `fact_check` cards specifically, embedding the verbatim claim being fact-checked would increase trust — worth considering in v2.
+
+What I did that's different from their current flow: **live cards during the conversation** (not just post-meeting synthesis), **click-to-expand into a persistent chat thread**, and **typed questions with transcript context**. The spec and prototype pointed to this layer; that's where I spent the time.
+
+---
+
 ## Stack
 
 - **Framework:** Next.js 16 App Router (React 19, TypeScript)
